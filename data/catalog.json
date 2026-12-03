@@ -4,7 +4,7 @@
     "tagline": "Arma 3 community archive",
     "discord": "https://discord.gg/F4JHDDYCf6",
     "protonRoot": "https://drive.proton.me/urls/6D07PC63PR#EzmwH5aYWpLP",
-    "updated": "2026-12-01"
+    "updated": "2026-12-03"
   },
   "categories": [
     {
@@ -355,6 +355,17 @@
       "protonPath": "UKRAINE/GUR"
     },
     {
+      "id": "3ba97e1493",
+      "name": "BLUESQNYURONIA",
+      "category": "usa",
+      "desc": "",
+      "tags": [],
+      "version": "—",
+      "sizeBytes": 0,
+      "updated": "",
+      "protonPath": "USA/@@BLUESQNYURONIA"
+    },
+    {
       "id": "83e5aa25ff",
       "name": "goon",
       "category": "usa",
@@ -476,28 +487,6 @@
       "protonPath": "USA/ARMY CAG"
     },
     {
-      "id": "91185be0f1",
-      "name": "B20",
-      "category": "usa",
-      "desc": "",
-      "tags": [],
-      "version": "—",
-      "sizeBytes": 0,
-      "updated": "",
-      "protonPath": "USA/B20"
-    },
-    {
-      "id": "b80769206e",
-      "name": "B23",
-      "category": "usa",
-      "desc": "",
-      "tags": [],
-      "version": "—",
-      "sizeBytes": 0,
-      "updated": "",
-      "protonPath": "USA/B23"
-    },
-    {
       "id": "371e70aeea",
       "name": "CAG ASQN",
       "category": "usa",
@@ -553,6 +542,17 @@
       "protonPath": "USA/Hyoon"
     },
     {
+      "id": "4cc4d04a13",
+      "name": "Louetta's B20",
+      "category": "usa",
+      "desc": "",
+      "tags": [],
+      "version": "—",
+      "sizeBytes": 0,
+      "updated": "",
+      "protonPath": "USA/Louetta's B20"
+    },
+    {
       "id": "35bb20c099",
       "name": "NSW BSQN",
       "category": "usa",
@@ -584,6 +584,17 @@
       "sizeBytes": 0,
       "updated": "",
       "protonPath": "USA/TD4 BSQN"
+    },
+    {
+      "id": "eec39236ad",
+      "name": "TFW",
+      "category": "usa",
+      "desc": "",
+      "tags": [],
+      "version": "—",
+      "sizeBytes": 0,
+      "updated": "",
+      "protonPath": "USA/TFW"
     },
     {
       "id": "c75e650ddd",
@@ -628,6 +639,17 @@
       "sizeBytes": 0,
       "updated": "",
       "protonPath": "USA/XYI"
+    },
+    {
+      "id": "d8db14d924",
+      "name": "YURONIAWEAPONS",
+      "category": "weapons",
+      "desc": "",
+      "tags": [],
+      "version": "—",
+      "sizeBytes": 0,
+      "updated": "",
+      "protonPath": "WEAPONS/@@YURONIAWEAPONS"
     },
     {
       "id": "211bb80929",
